@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:44:28.302Z",
+  "generatedAt": "2026-12-27T11:51:37.518Z",
   "owner": "ezshap-rgb",
   "apps": [
     {
@@ -43,6 +43,13 @@
       "description": "",
       "url": "https://ezshap-rgb.github.io/Collager-and-Cropper-Studio/",
       "icon": ""
+    },
+    {
+      "name": "mind-activator",
+      "title": "Mind Activation Studio",
+      "description": "10-Minute Morning Mind Activation Protocol — Flip Your On Switch",
+      "url": "https://ezshap-rgb.github.io/mind-activator/",
+      "icon": "https://ezshap-rgb.github.io/mind-activator/icons/apple-touch-icon.png"
     },
     {
       "name": "Momentum",
